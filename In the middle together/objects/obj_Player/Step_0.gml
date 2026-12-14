@@ -15,10 +15,15 @@ downKey  = ordSKey;
 //controls for the dude
 rightKey = rightArrowKey;
 leftKey  = leftArrowKey;
-jumpKey	 = keyboard_check(vk_up);
+jumpKey	 = keyboard_check(vk_up); 
 jumpKeyPressed = keyboard_check_pressed(vk_up);
 downKey  = downArrowKey;
 }
+
+//key buffering
+if jumpKeyPressed		{ jkeybuffertimer = buffertime; };
+if jkeybuffertimer > 0	{ jkeybufferd = 1; jkeybuffertimer--;  } else { jkeybufferd = 0; }
+
 
 
 state();
