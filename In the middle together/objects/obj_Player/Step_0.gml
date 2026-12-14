@@ -1,0 +1,24 @@
+
+getControls();
+
+//Change the controls depending on which player it is
+if PlayerSide == "Right"
+{
+//Controls for the gurl
+rightKey = ordDKey;
+leftKey  = ordAKey;
+jumpKey	 = ordWKey;
+jumpKeyPressed = keyboard_check_pressed(ord("W"));
+downKey  = ordSKey;
+} else
+{
+//controls for the dude
+rightKey = rightArrowKey;
+leftKey  = leftArrowKey;
+jumpKey	 = keyboard_check(vk_up);
+jumpKeyPressed = keyboard_check_pressed(vk_up);
+downKey  = downArrowKey;
+}
+
+
+state();
