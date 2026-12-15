@@ -1,3 +1,5 @@
+oldPressed = Pressed;
+
 with(instance_place( x, y, obj_Player ))  
 {
 	//check for the key while making sure its not being pressed down already
@@ -7,6 +9,5 @@ with(instance_place( x, y, obj_Player ))
 		other.Pressed = !other.Pressed;
 		other.CanPress = false;
 		other.alarm[0] = 10;
-		show_debug_message("Pressed")
 	}
 }
