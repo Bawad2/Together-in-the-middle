@@ -7,7 +7,7 @@ with(instance_place( x, y, obj_Player ))
 	{	
 		//change the state of the button
 		other.Pressed = !other.Pressed;
-		other.CanPress = false;
+		other.CanPress = false;                             
 		other.alarm[0] = 10;
 	}
 }
