@@ -1,0 +1,2 @@
+occupid = false;
+madeTheThingy = false;

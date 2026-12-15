@@ -2,7 +2,8 @@ switch(USE)
 {
 case "LEVELEND" :
 
-sprite_index = spr_LevelEndHeartAnimation
+sprite_index = spr_LevelEndHeartAnimation;
+
 
 break;
 

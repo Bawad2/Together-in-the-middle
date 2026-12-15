@@ -21,7 +21,7 @@ switch (Button_ID)
 	
 	case 2 :
 	//main menu button
-	layer_set_visible("PauseMenu" , false)
+	layer_set_visible( self.layer , false)
 	room_goto(rm_MainMenu);
 	
 	break;

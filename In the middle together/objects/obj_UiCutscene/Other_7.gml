@@ -7,9 +7,10 @@ case "MAINMENU" :
 break;
 
 case "LEVELEND" :
-	image_index = 0;
+	image_index = image_number - 1;;
 	image_speed = 0;
 	layer_set_visible("LevelEND", true)
+	
 break;
 
 

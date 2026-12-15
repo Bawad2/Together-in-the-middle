@@ -31,5 +31,20 @@ LEVEL MENU IS OVER( 9:00pm )
 alr what now
 HUD IT IS( 9:01pm )
 
+HUD COMPLETED ( 9:40pm)
+
+what now
+Level complete state tracker
+
+alr gotta do a bit of thinking for this one.
+when the a player touches the podium it turn the 
+alr im making separate podiums
+
+LEVEL END STATE IS REAL OMG IM SO CLOSE TO MAKING LEVELS( 10:24pm )
+
+
+
+
+
 
 
