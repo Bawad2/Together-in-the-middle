@@ -14,6 +14,9 @@ function setOnGround( _val = true)
 			
 }
 
+//Get set the downkey here
+downKey = 0;
+
 //get which player you are
 PlayerSide = "Right";
 

@@ -34,13 +34,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"spr_PlayerWalk",
-    "path":"sprites/spr_PlayerWalk/spr_PlayerWalk.yy",
-  },
-  "spriteMaskId":{
-    "name":"spr_Playeridle",
-    "path":"sprites/spr_Playeridle/spr_Playeridle.yy",
-  },
+  "spriteId":null,
+  "spriteMaskId":null,
   "visible":true,
 }
