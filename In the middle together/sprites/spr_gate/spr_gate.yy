@@ -1,8 +1,8 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_gate",
-  "bboxMode":2,
-  "bbox_bottom":4,
+  "bboxMode":0,
+  "bbox_bottom":31,
   "bbox_left":4,
   "bbox_right":28,
   "bbox_top":0,
