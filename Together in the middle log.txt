@@ -48,6 +48,20 @@ yep that but again( 11:37 )
 
 i have taken the decision of hard coding ts( 11:53pm )
 
+Day 3
+NEVA MIND
+
+fixed that gate shi in one freaking line( 10:11am )
+also added a bunch of levels
+
+working on the hint system( 10:46pm )
+
+hints system works( 11:11pm )
+
+for some reason you stickest o the wall on the right no idea why tho ( 11:13pm )
+
+alr just deleted the buggy code( 11"19pm )
+
 
 
 

@@ -19,6 +19,7 @@ downKey = 0;
 
 //get which player you are
 PlayerSide = "Right";
+cantMove = false;
 
 //change the sprite based on the player
 if PlayerSide == "Right" { sprite_index = spr_PlayerGurl; } else { sprite_index = spr_PlayerDude; }
@@ -83,41 +84,18 @@ stateFree = function stateFree()
 	if place_meeting( x + xspd, y, obj_wall)
 	{
 		
-		//check for slopes
-		if !place_meeting( x + xspd, y - abs(xspd)*2 - 3, obj_wall)
-		{
-			setOnGround()
-			while place_meeting( x + xspd, y , obj_wall) {  y -= _subPixel; }
-		} 
-		//regular collison if no slop but first celling
-		
-		else
-		{
-			//celling check
-			if !place_meeting(x + xspd, y + abs(yspd) + 2, obj_wall) 
-			{
-				while place_meeting( x + xspd, y , obj_wall) { y += 1; }
-			} 
-		//normal
-		else {
-			
 		//scoot up to the wall
 		var _pixelCheck = _subPixel * sign(xspd);
 		
 		
-		while !place_meeting( x + _pixelCheck, y, obj_wall)  {	x += _pixelCheck;  }
+		//while !place_meeting( x + _pixelCheck, y, obj_wall)  {	x += _pixelCheck;  }
 			
 		//STOP
 		xspd = 0;
-			}
-		}
+			
 	}
 
-//go down slopes
-if yspd >= 0 and !place_meeting( x + xspd, y + 1, obj_wall) and place_meeting( x + xspd, y + abs(xspd) + 1, obj_wall)
-{
-	while !place_meeting( x + xspd, y + 1, obj_wall) { y += 1; }
-}
+
 
 
 
@@ -188,10 +166,7 @@ if yspd >= 0 and !place_meeting( x + xspd, y + 1, obj_wall) and place_meeting( x
 	//scoot up to the wall
 		var _pixelCheck = _subPixel * sign(yspd);
 		
-		while !place_meeting( x , y + _pixelCheck, obj_wall)
-		{
-			y += _pixelCheck;	
-		}
+		//while !place_meeting( x , y + _pixelCheck, obj_wall){	y += _pixelCheck;	}
 		
 		yspd = 0;
 		jumpHoldTimer = 0;

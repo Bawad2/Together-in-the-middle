@@ -1,6 +1,8 @@
 
 getControls();
 
+if cantMove {exit;}
+
 //Change the controls depending on which player it is
 if PlayerSide == "Left"
 {
