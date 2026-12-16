@@ -6,7 +6,7 @@ switch (Button_ID)
 	//Game start button
 	if room != rm_test
 {
-	room = rm_test;
+	room_goto_next();
 	layer_set_visible("MainMenu", false)
 }
 		
