@@ -15,6 +15,11 @@
     {"name":"inst_7BAC41D9","path":"rooms/rm_test/rm_test.yy",},
     {"name":"inst_18A808FE","path":"rooms/rm_test/rm_test.yy",},
     {"name":"inst_719FB3D5","path":"rooms/rm_test/rm_test.yy",},
+    {"name":"inst_7B149185","path":"rooms/rm_test/rm_test.yy",},
+    {"name":"inst_1E87A8F9","path":"rooms/rm_test/rm_test.yy",},
+    {"name":"inst_4F2533C","path":"rooms/rm_test/rm_test.yy",},
+    {"name":"inst_1B49D9D5","path":"rooms/rm_test/rm_test.yy",},
+    {"name":"inst_4282F28F","path":"rooms/rm_test/rm_test.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -24,7 +29,22 @@
         {"$GMRInstance":"v4","%Name":"inst_5F1CC281","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5F1CC281","objectId":{"name":"obj_PressButtons","path":"objects/obj_PressButtons/obj_PressButtons.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_PressButtons","path":"objects/obj_PressButtons/obj_PressButtons.yy",},"propertyId":{"name":"COLOR","path":"objects/obj_PressButtons/obj_PressButtons.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"RED\"",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":224.0,"y":608.0,},
-        {"$GMRInstance":"v4","%Name":"inst_4575EBBE","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4575EBBE","objectId":{"name":"obj_gate","path":"objects/obj_gate/obj_gate.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":3.0,"x":896.0,"y":544.0,},
+        {"$GMRInstance":"v4","%Name":"inst_7B149185","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7B149185","objectId":{"name":"obj_PressButtons","path":"objects/obj_PressButtons/obj_PressButtons.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_PressButtons","path":"objects/obj_PressButtons/obj_PressButtons.yy",},"propertyId":{"name":"COLOR","path":"objects/obj_PressButtons/obj_PressButtons.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"YELLOW\"",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":160.0,"y":608.0,},
+        {"$GMRInstance":"v4","%Name":"inst_1E87A8F9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1E87A8F9","objectId":{"name":"obj_PressButtons","path":"objects/obj_PressButtons/obj_PressButtons.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_PressButtons","path":"objects/obj_PressButtons/obj_PressButtons.yy",},"propertyId":{"name":"COLOR","path":"objects/obj_PressButtons/obj_PressButtons.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"BLUE\"",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1088.0,"y":608.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4575EBBE","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4575EBBE","objectId":{"name":"obj_gate","path":"objects/obj_gate/obj_gate.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":3.0,"x":288.0,"y":160.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4F2533C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4F2533C","objectId":{"name":"obj_gate","path":"objects/obj_gate/obj_gate.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_gate","path":"objects/obj_gate/obj_gate.yy",},"propertyId":{"name":"COLOR","path":"objects/obj_gate/obj_gate.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"YELLOW\"",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":3.0,"x":288.0,"y":352.0,},
+        {"$GMRInstance":"v4","%Name":"inst_1B49D9D5","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1B49D9D5","objectId":{"name":"obj_gate","path":"objects/obj_gate/obj_gate.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_gate","path":"objects/obj_gate/obj_gate.yy",},"propertyId":{"name":"COLOR","path":"objects/obj_gate/obj_gate.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"YELLOW\"",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":3.0,"x":288.0,"y":448.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4282F28F","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4282F28F","objectId":{"name":"obj_gate","path":"objects/obj_gate/obj_gate.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_gate","path":"objects/obj_gate/obj_gate.yy",},"propertyId":{"name":"COLOR","path":"objects/obj_gate/obj_gate.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"BLUE\"",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":3.0,"x":288.0,"y":256.0,},
         {"$GMRInstance":"v4","%Name":"inst_7BAC41D9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7BAC41D9","objectId":{"name":"obj_gate","path":"objects/obj_gate/obj_gate.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_gate","path":"objects/obj_gate/obj_gate.yy",},"propertyId":{"name":"COLOR","path":"objects/obj_gate/obj_gate.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"RED\"",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":3.0,"x":288.0,"y":544.0,},

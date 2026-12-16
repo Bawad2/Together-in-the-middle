@@ -1,1 +1,0 @@
-gates_with_right_color[0] = "0"

@@ -2,7 +2,7 @@
 getControls();
 
 //Change the controls depending on which player it is
-if PlayerSide == "Right"
+if PlayerSide == "Left"
 {
 //Controls for the gurl
 rightKey = ordDKey;

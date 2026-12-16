@@ -38,7 +38,7 @@ yspd = 0;
 #region
 grav = .775
 termVel = 50;
-jspd = -6.15;
+jspd = -7.15;
 jumpMax = 1;
 jumpCount = 0;
 jumpHoldTimer = 0;

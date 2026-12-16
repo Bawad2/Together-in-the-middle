@@ -6,10 +6,10 @@ if Pressed != oldPressed
 {
 if instance_exists(obj_gate)
 {
-var gate_with_the_Right_color = noone;
-with(gate_with_the_Right_color)
+with(obj_gate)
 {	
-	Open = !Open
+	if COLOR == other.COLOR { Open = !Open  }
+
 }
 }
 }

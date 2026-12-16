@@ -36,9 +36,9 @@ switch (Button_ID)
 	break;
 	
 	case 4:
-	//Go to skill shop button
-	layer_set_visible("SkillShop", true);
-	layer_set_visible("Details", true);
+	//next level button
+	room_goto_next();
+	layer_set_visible( "LevelEND", false )
 	
 	break;
 	
