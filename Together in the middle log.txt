@@ -68,6 +68,29 @@ yeah im jus gonna perp a demo and ship it to itch
 
 a few more buttons level
 
+uploaded the very early demo( 12:53 ) 16/12/2026
+
+alr imma add the sfx and some extra level before I sleep now
+(10:39 PM 12/16/2026)
+
+gonna list out all the sfx i need:
+- UI interact
+- UI click
+- Heart Breaking
+- Main Menu Music 
+-  Button press sound
+- Gate Open sound
+- gate close sound
+- Sticking to the podium sound
+- Heart repair sound
+- Level end jingle 
+- Player walking sound
+- Player Jumping sound
+-Movement levels music
+- button levels jingle
+
+
+alr im just gonna work on these tmrw i go sleep now(11:00 PM 12/16/2026)
 
 
 

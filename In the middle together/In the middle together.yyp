@@ -10,6 +10,9 @@
   },
   "defaultScriptType":1,
   "Folders":[
+    {"$GMFolder":"","%Name":"AUDIO","folderPath":"folders/AUDIO.yy","name":"AUDIO","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"MUSIC","folderPath":"folders/AUDIO/MUSIC.yy","name":"MUSIC","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"SFX","folderPath":"folders/AUDIO/SFX.yy","name":"SFX","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"UI","folderPath":"folders/Objects/UI.yy","name":"UI","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"General","folderPath":"folders/Objects/UI/General.yy","name":"General","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -56,6 +59,7 @@
     {"id":{"name":"RoomUI","path":"roomui/RoomUI/RoomUI.yy",},},
     {"id":{"name":"UniversalFunctions","path":"scripts/UniversalFunctions/UniversalFunctions.yy",},},
     {"id":{"name":"VaribleTracker","path":"scripts/VaribleTracker/VaribleTracker.yy",},},
+    {"id":{"name":"snd_Walk","path":"sounds/snd_Walk/snd_Walk.yy",},},
     {"id":{"name":"spr_Button_B","path":"sprites/spr_Button_B/spr_Button_B.yy",},},
     {"id":{"name":"spr_Button_G","path":"sprites/spr_Button_G/spr_Button_G.yy",},},
     {"id":{"name":"spr_Button_R","path":"sprites/spr_Button_R/spr_Button_R.yy",},},

@@ -29,8 +29,8 @@ if PlayerSide == "Right" { sprite_index = spr_PlayerGurl; } else { sprite_index 
 face = 1;
 moveDir = 0;
 runtype = 0;
-moveSpd[0] = 2;
-moveSpd[1] = 5;
+moveSpd[0] = 4;
+moveSpd[1] = 2;
 xspd = 0;
 yspd = 0;
 #endregion
@@ -78,6 +78,9 @@ stateFree = function stateFree()
 	//get xspd
 	
 	xspd = moveDir * moveSpd[runtype]; 
+	
+	//Sounds
+	if xspd != 0 and !audio_is_playing(snd_Walk) { audio_play_sound( snd_Walk, 4, false ) }
 	
 	//X collisons
 	var _subPixel = .5;
