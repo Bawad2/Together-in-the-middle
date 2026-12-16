@@ -1,4 +1,6 @@
 
+if room == rm_END {  move_wrap( true, true, 10) }
+
 getControls();
 
 if cantMove {exit;}
