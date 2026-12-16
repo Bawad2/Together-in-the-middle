@@ -7,12 +7,6 @@
   "inheritLayers":false,
   "instanceCreationOrder":[
     {"name":"inst_3C3563F1","path":"rooms/rm_MainMenu/rm_MainMenu.yy",},
-    {"name":"inst_64D48C25","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_52189DFF","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_52A92DC1","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_5171DEBF","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_16694124","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_4638E02D","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_8BE969C","path":"rooms/rm_MainMenu/rm_MainMenu.yy",},
     {"name":"inst_9099471","path":"rooms/rm_MainMenu/rm_MainMenu.yy",},
     {"name":"inst_48F9A67","path":"rooms/rm_MainMenu/rm_MainMenu.yy",},

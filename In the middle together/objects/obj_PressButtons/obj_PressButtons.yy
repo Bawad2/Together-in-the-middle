@@ -35,8 +35,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_Button",
-    "path":"sprites/spr_Button/spr_Button.yy",
+    "name":"spr_Button_G",
+    "path":"sprites/spr_Button_G/spr_Button_G.yy",
   },
   "spriteMaskId":null,
   "visible":true,

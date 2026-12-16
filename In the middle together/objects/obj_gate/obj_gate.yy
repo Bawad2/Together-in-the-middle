@@ -36,8 +36,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_gate",
-    "path":"sprites/spr_gate/spr_gate.yy",
+    "name":"spr_gate_G",
+    "path":"sprites/spr_gate_G/spr_gate_G.yy",
   },
   "spriteMaskId":null,
   "visible":true,
