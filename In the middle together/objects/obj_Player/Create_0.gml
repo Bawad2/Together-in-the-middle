@@ -24,6 +24,10 @@ cantMove = false;
 //change the sprite based on the player
 if PlayerSide == "Right" { sprite_index = spr_PlayerGurl; } else { sprite_index = spr_PlayerDude; }
 
+///SOund shi
+CanPlayWalkSound = 1;
+
+
 //movement
 #region
 face = 1;
@@ -80,7 +84,7 @@ stateFree = function stateFree()
 	xspd = moveDir * moveSpd[runtype]; 
 	
 	//Sounds
-	if xspd != 0 and !audio_is_playing(snd_Walk) { audio_play_sound( snd_Walk, 4, false ) }
+	if xspd != 0 and CanPlayWalkSound and onGround { audio_play_sound( snd_Walk, 4, false, 0.1*global.Volume/100 ); alarm[0] = 15; CanPlayWalkSound = 0  }
 	
 	//X collisons
 	var _subPixel = .5;

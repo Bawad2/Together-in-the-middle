@@ -74,26 +74,32 @@ alr imma add the sfx and some extra level before I sleep now
 (10:39 PM 12/16/2026)
 
 gonna list out all the sfx i need:
-- UI interact
-- UI click
-- Heart Breaking
-- Main Menu Music 
--  Button press sound
-- Gate Open sound
-- gate close sound
-- Sticking to the podium sound
-- Heart repair sound
-- Level end jingle 
-- Player walking sound
+- UI interact DONE
+- UI click DONE
+- Heart Breaking |
+- Main Menu Music  
+-  Button press sound |
+- Sticking to the podium sound |
+- Level end jingle  |
+- Player walking sound DONE
 - Player Jumping sound
--Movement levels music
-- button levels jingle
+- Player Falling sound
+-Movement levels music | 
+- button levels jingle |
 
 
 alr im just gonna work on these tmrw i go sleep now(11:00 PM 12/16/2026)
 
+day 4
+Alr im back 8:22 PM 12/17/2026
+I hate school
 
+alr So new levels are a priority and lwk gotta wait for the artist to send me all the files ( 8:22 PM 12/17/2026 )
 
+yeah so got distracted and started work on the SFX instead( 8:40 PM  )
 
+alr lemme add room Transitions rq( 8:57 PM)
+
+yeah no im not adding Transitions :D ( 9:33 PM  )
 
 

@@ -1,3 +1,5 @@
+//Play the sound
+if !audio_is_playing(snd_UI_Click) { audio_play_sound( snd_UI_Click, 1000, false, 0.3*(global.Volume/100)  ) }
 
 switch (Button_ID)
 {
@@ -37,8 +39,8 @@ switch (Button_ID)
 	
 	case 4:
 	//next level button
-	room_goto_next();
 	layer_set_visible( "LevelEND", false )
+	room_goto_next();
 	
 	break;
 	

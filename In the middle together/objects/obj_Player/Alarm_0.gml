@@ -1,0 +1,1 @@
+CanPlayWalkSound = 1;
