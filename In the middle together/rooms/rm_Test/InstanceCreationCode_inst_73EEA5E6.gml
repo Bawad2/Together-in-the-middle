@@ -1,1 +1,1 @@
-PlayerSide = "Left"
+PlayerSide = "Left";

@@ -34,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_MainMenuHeartAnimation",
-    "path":"sprites/spr_MainMenuHeartAnimation/spr_MainMenuHeartAnimation.yy",
+    "name":"spr_HeartBreak",
+    "path":"sprites/spr_HeartBreak/spr_HeartBreak.yy",
   },
   "spriteMaskId":null,
   "visible":true,

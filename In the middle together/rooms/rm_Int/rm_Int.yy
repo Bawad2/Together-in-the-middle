@@ -1,12 +1,12 @@
 {
   "$GMRoom":"v1",
-  "%Name":"rm_Int",
-  "creationCodeFile":"rooms/rm_Int/RoomCreationCode.gml",
+  "%Name":"rm_int",
+  "creationCodeFile":"rooms/rm_int/RoomCreationCode.gml",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_2AA925EC","path":"rooms/rm_Int/rm_Int.yy",},
+    {"name":"inst_2AA925EC","path":"rooms/rm_int/rm_int.yy",},
     {"name":"inst_64D48C25","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_52189DFF","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_52A92DC1","path":"roomui/RoomUI/RoomUI.yy",},
@@ -21,7 +21,7 @@
       ],"layers":[],"name":"Player","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4287399196,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
-  "name":"rm_Int",
+  "name":"rm_int",
   "parent":{
     "name":"Rooms",
     "path":"folders/Rooms.yy",

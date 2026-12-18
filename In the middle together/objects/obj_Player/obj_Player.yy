@@ -37,8 +37,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_PlayerGurl",
-    "path":"sprites/spr_PlayerGurl/spr_PlayerGurl.yy",
+    "name":"spr_PlayerDude",
+    "path":"sprites/spr_PlayerDude/spr_PlayerDude.yy",
   },
   "spriteMaskId":null,
   "visible":true,
