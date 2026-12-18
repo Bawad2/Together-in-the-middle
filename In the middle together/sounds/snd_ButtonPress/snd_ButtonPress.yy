@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.10667634,
+  "duration":0.106530614,
   "exportDir":"",
   "name":"snd_ButtonPress",
   "parent":{
@@ -20,7 +20,7 @@
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
-  "sampleRate":5512,
+  "sampleRate":44100,
   "soundFile":"snd_ButtonPress.ogg",
   "volume":1.0,
 }

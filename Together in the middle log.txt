@@ -76,16 +76,16 @@ alr imma add the sfx and some extra level before I sleep now
 gonna list out all the sfx i need:
 - UI interact DONE
 - UI click DONE
-- Heart Breaking |
-- Main Menu Music  
--  Button press sound |
-- Sticking to the podium sound |
-- Level end jingle  |
+- Heart Breaking | DONE
+- Main Menu Music   DONE
+-  Button press sound |DONE
+- Sticking to the podium sound |DONE
+- Level end jingle  | DONE
 - Player walking sound DONE
 - Player Jumping sound
 - Player Falling sound
--Movement levels music | 
-- button levels jingle |
+-Movement levels music |DONE 
+- button levels jingle |DONE
 
 
 alr im just gonna work on these tmrw i go sleep now(11:00 PM 12/16/2026)
@@ -102,4 +102,9 @@ alr lemme add room Transitions rq( 8:57 PM)
 
 yeah no im not adding Transitions :D ( 9:33 PM  )
 
+back again( 11:29 AM )
+
+supa lock in day
+
+alr gonna finish all the sfx before jummah
 

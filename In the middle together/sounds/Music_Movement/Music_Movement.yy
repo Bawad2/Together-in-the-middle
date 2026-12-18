@@ -20,7 +20,7 @@
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
-  "sampleRate":22050,
-  "soundFile":"Music_Movement.mp3",
+  "sampleRate":44100,
+  "soundFile":"Music_Movement.ogg",
   "volume":1.0,
 }

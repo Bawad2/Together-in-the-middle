@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":64.0,
+  "duration":92.24998,
   "exportDir":"",
   "name":"Music_MainMenu",
   "parent":{
@@ -20,7 +20,7 @@
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
-  "sampleRate":22050,
-  "soundFile":"Music_MainMenu.mp3",
-  "volume":0.32,
+  "sampleRate":44100,
+  "soundFile":"Music_MainMenu.ogg",
+  "volume":1.0,
 }

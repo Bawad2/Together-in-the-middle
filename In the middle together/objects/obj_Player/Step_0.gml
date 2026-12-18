@@ -1,4 +1,4 @@
-
+//if room == rm_test and os_type == os_gxgames and audio_system_is_available() { room_goto(rm_MainMenu); }
 if room == rm_END {  move_wrap( true, true, 10) }
 
 getControls();

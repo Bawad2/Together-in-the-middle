@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.040457185,
+  "duration":0.04038549,
   "exportDir":"",
   "name":"snd_UI_Interact",
   "parent":{
@@ -20,7 +20,7 @@
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
-  "sampleRate":5512,
+  "sampleRate":44100,
   "soundFile":"snd_UI_Interact.ogg",
   "volume":1.0,
 }

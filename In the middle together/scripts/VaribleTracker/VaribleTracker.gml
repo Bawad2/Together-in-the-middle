@@ -1,1 +1,1 @@
-global.Volume = 100;
+global.Volume = 300;

@@ -9,5 +9,6 @@ with(instance_place( x, y, obj_Player ))
 		other.Pressed = !other.Pressed;
 		other.CanPress = false;                             
 		other.alarm[0] = 30;
+		if !audio_is_playing(snd_ButtonPress) { audio_play_sound( snd_ButtonPress, 1000, false, 0.2*(global.Volume/100) ) }
 	}
 }
