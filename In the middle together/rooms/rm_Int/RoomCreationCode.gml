@@ -1,0 +1,1 @@
+if  os_type == os_gxgames  { room_goto_next(); }
