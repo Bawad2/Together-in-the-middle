@@ -22,13 +22,15 @@ PlayerSide = "Right";
 cantMove = false;
 
 //change the sprite based on the player
-if PlayerSide == "Right" 
+if sprite_index == spr_GirlIdle 
 { 
-	sIdle = spr_PlayerGirl;
+	sIdle = spr_GirlIdle;
+	sWalk = spr_GirlWalk
 
 } else 
 { 
-	sIdle = spr_PlayerDude; 
+	sIdle = spr_GuyIdle;
+	sWalk = spr_GuyWalk
 }
 
 ///SOund shi
@@ -199,7 +201,7 @@ stateFree = function stateFree()
 #region
 
 
-//if abs(xspd) > 0  { sprite_index = sWalk;  } else { sprite_index = sIdle;  }
+if abs(xspd) > 0  { sprite_index = sWalk;  } else { sprite_index = sIdle;  }
 //if abs(xspd) >= moveSpd[1] { sprite_index = sRunning; }
 //if !onGround { sprite_index = sJumping } 
 
