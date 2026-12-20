@@ -26,11 +26,13 @@ if sprite_index == spr_GirlIdle
 { 
 	sIdle = spr_GirlIdle;
 	sWalk = spr_GirlWalk
+	MaskSprite = spr_GirlIdle;
 
 } else 
 { 
 	sIdle = spr_GuyIdle;
 	sWalk = spr_GuyWalk
+	MaskSprite = spr_GuyIdle;
 }
 
 ///SOund shi
@@ -206,7 +208,7 @@ if abs(xspd) > 0  { sprite_index = sWalk;  } else { sprite_index = sIdle;  }
 //if !onGround { sprite_index = sJumping } 
 
 //set collisons
-//	mask_index = MaskSprite;
+	mask_index = MaskSprite;
 #endregion
 
 //MOVE

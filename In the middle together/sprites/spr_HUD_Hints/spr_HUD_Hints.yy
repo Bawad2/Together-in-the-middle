@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"spr_HUD_Hints",
   "bboxMode":0,
-  "bbox_bottom":27,
+  "bbox_bottom":25,
   "bbox_left":0,
-  "bbox_right":16,
+  "bbox_right":19,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":28,
+  "height":26,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"973a307b-b98d-4f3e-adae-9ec2b3ed97bb","blendMode":0,"displayName":"default","isLocked":false,"name":"973a307b-b98d-4f3e-adae-9ec2b3ed97bb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":17,
+  "width":20,
 }
